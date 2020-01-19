@@ -1,0 +1,1 @@
+main-  ask if you want to activate the menual game or the automat game. activate the game that the player want.
